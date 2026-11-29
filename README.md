@@ -316,7 +316,7 @@ The linked training runs expose reward curves and component metrics. I use these
 | Finance | Nov 28, 2026 | [AI agents are coming for big business](https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1) |
 | Finance | Nov 28, 2026 | [The little court that’s never been busier. Or under more pressure](https://www.ft.com/content/1c5e962f-d2db-4ecc-8ab8-0294c1d41dbe) |
 | Finance | Nov 28, 2026 | [‘Only in America’ and other good lies](https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1) |
-| Finance | Nov 27, 2026 | [Can AI crack encryption?](https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1) |
+| Finance | Nov 28, 2026 | [Iran hitting same ships twice to deter traffic from Strait of Hormuz](https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1) |
 
 <!-- NEWS:END -->
 
