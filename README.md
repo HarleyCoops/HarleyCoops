@@ -313,10 +313,10 @@ The linked training runs expose reward curves and component metrics. I use these
 | Market | Nov 26, 2026 | [Robots could be doing household chores in just 1-2 years, Chinese EV firm says](https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html) |
 | Market | Nov 26, 2026 | [Beware higher correlation but nab high U.S. credit yields, fund managers say](https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html) |
 | Finance | Nov 28, 2026 | [The Russian billionaire with a secret stake in Tether](https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1) |
-| Finance | Nov 28, 2026 | [AI agents are coming for big business](https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1) |
-| Finance | Nov 28, 2026 | [The little court that’s never been busier. Or under more pressure](https://www.ft.com/content/1c5e962f-d2db-4ecc-8ab8-0294c1d41dbe) |
-| Finance | Nov 28, 2026 | [‘Only in America’ and other good lies](https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1) |
-| Finance | Nov 28, 2026 | [Iran hitting same ships twice to deter traffic from Strait of Hormuz](https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1) |
+| Finance | Nov 29, 2026 | [Back when Big Tech was good](https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da) |
+| Finance | Nov 29, 2026 | [China’s green energy trading revolution](https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1) |
+| Finance | Nov 29, 2026 | [Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’](https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a) |
+| Finance | Nov 29, 2026 | [Google DeepMind chief says recent leap in AI capabilities is from self-improvement](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1) |
 
 <!-- NEWS:END -->
 
