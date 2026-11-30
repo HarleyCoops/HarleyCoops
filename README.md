@@ -312,11 +312,11 @@ The linked training runs expose reward curves and component metrics. I use these
 | Market | Nov 26, 2026 | [Semiconductor chips are the new oil. Here's why](https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html) |
 | Market | Nov 26, 2026 | [Robots could be doing household chores in just 1-2 years, Chinese EV firm says](https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html) |
 | Market | Nov 26, 2026 | [Beware higher correlation but nab high U.S. credit yields, fund managers say](https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html) |
-| Finance | Nov 29, 2026 | [Spain’s far right wins chance to join government as PM Sánchez defeated](https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1) |
-| Finance | Nov 29, 2026 | [Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower](https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1) |
-| Finance | Nov 29, 2026 | [Europe needs to learn to choose greed over fear](https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1) |
-| Finance | Nov 29, 2026 | [Google DeepMind chief says recent leap in AI capabilities is from self-improvement](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1) |
-| Finance | Nov 29, 2026 | [AI disruption prompts US law firms to delay private equity deals](https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1) |
+| Finance | Nov 30, 2026 | [Spain’s far right wins chance to govern as Sánchez is defeated](https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1) |
+| Finance | Nov 30, 2026 | [Spanish rightward shift sets tone for Europe’s election supercycle](https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1) |
+| Finance | Nov 30, 2026 | [Spain’s triumphant far-right ‘man of action’](https://www.ft.com/content/3e6d3316-0063-4b69-b650-56c65c59b48c?syn-25a6b1a6=1) |
+| Finance | Nov 30, 2026 | [How Saudi Arabia’s dreams came under attack](https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1) |
+| Finance | Nov 30, 2026 | [Time for Warsh to be himself](https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1) |
 
 <!-- NEWS:END -->
 
