@@ -315,8 +315,8 @@ The linked training runs expose reward curves and component metrics. I use these
 | Finance | Nov 30, 2026 | [Spain’s far right wins chance to govern as Sánchez is defeated](https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1) |
 | Finance | Nov 30, 2026 | [Spanish rightward shift sets tone for Europe’s election supercycle](https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1) |
 | Finance | Nov 30, 2026 | [Spain’s triumphant far-right ‘man of action’](https://www.ft.com/content/3e6d3316-0063-4b69-b650-56c65c59b48c?syn-25a6b1a6=1) |
-| Finance | Nov 30, 2026 | [How Saudi Arabia’s dreams came under attack](https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1) |
-| Finance | Nov 30, 2026 | [Time for Warsh to be himself](https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1) |
+| Finance | Nov 30, 2026 | [Saudi Arabia at war](https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1) |
+| Finance | Nov 30, 2026 | [Warsh needs to end the ‘Fed put’](https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1) |
 
 <!-- NEWS:END -->
 
