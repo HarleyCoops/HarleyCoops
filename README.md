@@ -313,8 +313,8 @@ The linked training runs expose reward curves and component metrics. I use these
 | Market | Nov 26, 2026 | [Semiconductor chips are the new oil. Here's why](https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html) |
 | Market | Nov 26, 2026 | [Robots could be doing household chores in just 1-2 years, Chinese EV firm says](https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html) |
 | Finance | Nov 30, 2026 | [Anthropic delays next model to improve safety](https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1) |
-| Finance | Nov 30, 2026 | [Nvidia launches new measures to better comply with US export controls](https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1) |
 | Finance | Nov 30, 2026 | [US tech stocks rise at end of bruising month](https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1) |
+| Finance | Nov 30, 2026 | [Nvidia launches new measures to better comply with US export controls](https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1) |
 | Finance | Nov 30, 2026 | [Saudi Arabia at war](https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1) |
 | Finance | Nov 30, 2026 | [The US financial system needs updating for the AI revolution](https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2) |
 
