@@ -314,8 +314,8 @@ The linked training runs expose reward curves and component metrics. I use these
 | Market | Nov 26, 2026 | [Semiconductor chips are the new oil. Here's why](https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html) |
 | Finance | Dec 01, 2026 | [OpenAI investor doubts grow over valuation and cash needs](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1) |
 | Finance | Dec 01, 2026 | [Anthropic discovers theoretical way to solve complex maths used in encryption](https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1) |
-| Finance | Dec 01, 2026 | [AI hacking is pushing up costs for companies, warns Bain Capital boss](https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1) |
 | Finance | Dec 01, 2026 | [How AI became the biggest threat to global finance](https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1) |
+| Finance | Dec 01, 2026 | [The mysterious downfall of Shanghai’s party boss](https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1) |
 | Finance | Dec 01, 2026 | [Trump is making his tariff wall impossible to dismantle](https://www.ft.com/content/bb3d3992-33df-416d-bc63-4e610983a55f) |
 
 <!-- NEWS:END -->
