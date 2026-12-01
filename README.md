@@ -307,16 +307,16 @@ The linked training runs expose reward curves and component metrics. I use these
 <!-- NEWS:START -->
 | Category | Date | Headline |
 |----------|------|----------|
+| Market | Dec 01, 2026 | [Gen Z is more likely to bet on sports than invest, poll finds](https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html) |
 | Market | Dec 01, 2026 | [China restricts exports of humanoid robots — and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html) |
 | Market | Nov 30, 2026 | [Bill Ackman sees a ‘bull run’ to end 2026](https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html) |
 | Market | Nov 27, 2026 | [The S&P 500 is in a correction. Bear markets and recessions don't always follow](https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html) |
 | Market | Nov 26, 2026 | [Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs](https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html) |
-| Market | Nov 26, 2026 | [Semiconductor chips are the new oil. Here's why](https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html) |
-| Finance | Dec 01, 2026 | [OpenAI investor doubts grow over valuation and cash needs](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1) |
-| Finance | Dec 01, 2026 | [Anthropic discovers theoretical way to solve complex maths used in encryption](https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1) |
-| Finance | Dec 01, 2026 | [How AI became the biggest threat to global finance](https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1) |
+| Finance | Dec 01, 2026 | [Huang says he did not give sensitive information to suspected Chinese spy](https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1) |
+| Finance | Dec 01, 2026 | [Trump and Huang can’t save each other](https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1) |
+| Finance | Dec 01, 2026 | [The three crucial questions facing Jensen Huang on Capitol Hill](https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1) |
+| Finance | Dec 01, 2026 | [Trump’s big healthcare cuts begin to bite](https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8?syn-25a6b1a6=1) |
 | Finance | Dec 01, 2026 | [The mysterious downfall of Shanghai’s party boss](https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1) |
-| Finance | Dec 01, 2026 | [Trump is making his tariff wall impossible to dismantle](https://www.ft.com/content/bb3d3992-33df-416d-bc63-4e610983a55f) |
 
 <!-- NEWS:END -->
 
