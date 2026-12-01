@@ -307,16 +307,16 @@ The linked training runs expose reward curves and component metrics. I use these
 <!-- NEWS:START -->
 | Category | Date | Headline |
 |----------|------|----------|
+| Market | Dec 01, 2026 | [China restricts exports of humanoid robots — and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html) |
 | Market | Nov 30, 2026 | [Bill Ackman sees a ‘bull run’ to end 2026](https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html) |
 | Market | Nov 27, 2026 | [The S&P 500 is in a correction. Bear markets and recessions don't always follow](https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html) |
 | Market | Nov 26, 2026 | [Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs](https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html) |
 | Market | Nov 26, 2026 | [Semiconductor chips are the new oil. Here's why](https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html) |
-| Market | Nov 26, 2026 | [Robots could be doing household chores in just 1-2 years, Chinese EV firm says](https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html) |
-| Finance | Nov 30, 2026 | [Anthropic delays next model to improve safety](https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1) |
-| Finance | Nov 30, 2026 | [US tech stocks rise at end of bruising month](https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1) |
-| Finance | Nov 30, 2026 | [Nvidia launches new measures to better comply with US export controls](https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1) |
-| Finance | Nov 30, 2026 | [Saudi Arabia at war](https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1) |
-| Finance | Nov 30, 2026 | [The US financial system needs updating for the AI revolution](https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2) |
+| Finance | Dec 01, 2026 | [OpenAI investor doubts grow over valuation and cash needs](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1) |
+| Finance | Dec 01, 2026 | [Anthropic discovers theoretical way to solve complex maths used in encryption](https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1) |
+| Finance | Dec 01, 2026 | [AI hacking is pushing up costs for companies, warns Bain Capital boss](https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1) |
+| Finance | Dec 01, 2026 | [How AI became the biggest threat to global finance](https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1) |
+| Finance | Dec 01, 2026 | [Trump is making his tariff wall impossible to dismantle](https://www.ft.com/content/bb3d3992-33df-416d-bc63-4e610983a55f) |
 
 <!-- NEWS:END -->
 
