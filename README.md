@@ -312,11 +312,11 @@ The linked training runs expose reward curves and component metrics. I use these
 | Market | Dec 01, 2026 | [China restricts exports of humanoid robots — and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html) |
 | Market | Nov 30, 2026 | [Bill Ackman sees a ‘bull run’ to end 2026](https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html) |
 | Market | Nov 27, 2026 | [The S&P 500 is in a correction. Bear markets and recessions don't always follow](https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html) |
-| Finance | Dec 01, 2026 | [Warren Buffett dies at 96](https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1) |
-| Finance | Dec 01, 2026 | [How a ‘super violent’ cartel took over Mexico’s ‘Hamptons’](https://www.ft.com/content/602a0f7c-630e-4421-82a4-d066e7722c7e?syn-25a6b1a6=1) |
-| Finance | Dec 01, 2026 | [The ‘intelligence explosion’ must be contained](https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1) |
-| Finance | Dec 01, 2026 | [Trump is making his tariff wall impossible to dismantle](https://www.ft.com/content/bb3d3992-33df-416d-bc63-4e610983a55f) |
-| Finance | Dec 01, 2026 | [Huang says he did not give sensitive information to suspected Chinese spy](https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [Warren Buffett, America’s legendary investor, dies at 96](https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [Industry titans from Jamie Dimon to Bill Gates remember Buffett](https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [Buffett in his own words](https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [Warren Buffett, investor and philanthropist, 1930-2026](https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [Sometimes 8% growth is better than 10%](https://www.ft.com/content/2513416e-404e-42f3-9ccf-d6c49611fb1e?syn-25a6b1a6=1) |
 
 <!-- NEWS:END -->
 
