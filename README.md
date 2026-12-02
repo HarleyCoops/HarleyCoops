@@ -309,14 +309,14 @@ The linked training runs expose reward curves and component metrics. I use these
 |----------|------|----------|
 | Market | Dec 02, 2026 | [Warren Buffett, the billionaire sage of investing, dies at age 96](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) |
 | Market | Dec 01, 2026 | [Gen Z is more likely to bet on sports than invest, poll finds](https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html) |
-| Market | Dec 01, 2026 | [China restricts exports of humanoid robots — and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html) |
+| Market | Dec 02, 2026 | [China restricts exports of humanoid robots — and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html) |
 | Market | Nov 30, 2026 | [Bill Ackman sees a ‘bull run’ to end 2026](https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html) |
 | Market | Nov 27, 2026 | [The S&P 500 is in a correction. Bear markets and recessions don't always follow](https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html) |
 | Finance | Dec 02, 2026 | [Warren Buffett, America’s legendary investor, dies at 96](https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1) |
-| Finance | Dec 02, 2026 | [Industry titans from Jamie Dimon to Bill Gates remember Buffett](https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1) |
-| Finance | Dec 02, 2026 | [Buffett in his own words](https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1) |
-| Finance | Dec 02, 2026 | [Warren Buffett, investor and philanthropist, 1930-2026](https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1) |
-| Finance | Dec 02, 2026 | [Sometimes 8% growth is better than 10%](https://www.ft.com/content/2513416e-404e-42f3-9ccf-d6c49611fb1e?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [How the ‘Oracle of Omaha’ became the world’s greatest investor](https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes](https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [The six deals that shaped Buffett’s career](https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [Buffett proved you don’t need to be a genius to get rich](https://www.ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1) |
 
 <!-- NEWS:END -->
 
