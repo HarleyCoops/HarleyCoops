@@ -312,11 +312,11 @@ The linked training runs expose reward curves and component metrics. I use these
 | Market | Dec 02, 2026 | [China restricts exports of humanoid robots — and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html) |
 | Market | Nov 30, 2026 | [Bill Ackman sees a ‘bull run’ to end 2026](https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html) |
 | Market | Nov 27, 2026 | [The S&P 500 is in a correction. Bear markets and recessions don't always follow](https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html) |
-| Finance | Dec 02, 2026 | [Huang vows to ‘keep national security in mind’ after Washington grilling](https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1) |
-| Finance | Dec 02, 2026 | [Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill](https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1) |
-| Finance | Dec 02, 2026 | [The six deals that shaped Buffett’s career](https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1) |
-| Finance | Dec 02, 2026 | [Death of a law firm](https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819?syn-25a6b1a6=1) |
-| Finance | Dec 02, 2026 | [Warren Buffett versus the world’s mightiest hedge funds](https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851) |
+| Finance | Dec 03, 2026 | [Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures](https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1) |
+| Finance | Dec 03, 2026 | [US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’](https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1) |
+| Finance | Dec 03, 2026 | [America’s super-rich are on the move. Destination: Nashville](https://www.ft.com/content/e6752f70-5137-4e64-a569-7da7f7c4e947?syn-25a6b1a6=1) |
+| Finance | Dec 03, 2026 | [Buffett family foundations face $8bn annual giveaway](https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1) |
+| Finance | Dec 03, 2026 | [Don’t blame politicians for our economic woes](https://www.ft.com/content/a5890d35-103c-4901-8910-4ed29c7af1c1?syn-25a6b1a6=1) |
 
 <!-- NEWS:END -->
 
