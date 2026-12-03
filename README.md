@@ -312,11 +312,11 @@ The linked training runs expose reward curves and component metrics. I use these
 | Market | Dec 02, 2026 | [China restricts exports of humanoid robots — and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html) |
 | Market | Nov 30, 2026 | [Bill Ackman sees a ‘bull run’ to end 2026](https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html) |
 | Market | Nov 27, 2026 | [The S&P 500 is in a correction. Bear markets and recessions don't always follow](https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html) |
-| Finance | Dec 03, 2026 | [Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures](https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1) |
-| Finance | Dec 03, 2026 | [US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’](https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1) |
-| Finance | Dec 03, 2026 | [America’s super-rich are on the move. Destination: Nashville](https://www.ft.com/content/e6752f70-5137-4e64-a569-7da7f7c4e947?syn-25a6b1a6=1) |
+| Finance | Dec 03, 2026 | [Tech firms and US warn of urgent encryption threat](https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1) |
+| Finance | Dec 03, 2026 | [Bitcoin tumbles as NSA warning sparks crypto security fears](https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1) |
+| Finance | Dec 03, 2026 | [The unlikely policemen of Wall Street’s new money machine](https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1) |
 | Finance | Dec 03, 2026 | [Buffett family foundations face $8bn annual giveaway](https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1) |
-| Finance | Dec 03, 2026 | [Don’t blame politicians for our economic woes](https://www.ft.com/content/a5890d35-103c-4901-8910-4ed29c7af1c1?syn-25a6b1a6=1) |
+| Finance | Dec 03, 2026 | [Making up for Elon Musk’s vandalism of foreign aid](https://www.ft.com/content/9d3218e6-88f4-4cc6-81fa-09f21315d26e?syn-25a6b1a6=1) |
 
 <!-- NEWS:END -->
 
