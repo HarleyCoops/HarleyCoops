@@ -312,11 +312,11 @@ The linked training runs expose reward curves and component metrics. I use these
 | Market | Dec 02, 2026 | [China restricts exports of humanoid robots — and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html) |
 | Market | Nov 30, 2026 | [Bill Ackman sees a ‘bull run’ to end 2026](https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html) |
 | Market | Nov 27, 2026 | [The S&P 500 is in a correction. Bear markets and recessions don't always follow](https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html) |
-| Finance | Dec 02, 2026 | [How the ‘Oracle of Omaha’ became the world’s greatest investor](https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1) |
-| Finance | Dec 02, 2026 | [Buffett proved you don’t need to be a genius to get rich](https://www.ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1) |
-| Finance | Dec 02, 2026 | [‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes](https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [Huang vows to ‘keep national security in mind’ after Washington grilling](https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill](https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1) |
 | Finance | Dec 02, 2026 | [The six deals that shaped Buffett’s career](https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1) |
-| Finance | Dec 02, 2026 | [Warren Buffett’s unrepeatable success](https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [Death of a law firm](https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819?syn-25a6b1a6=1) |
+| Finance | Dec 02, 2026 | [Warren Buffett versus the world’s mightiest hedge funds](https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851) |
 
 <!-- NEWS:END -->
 
