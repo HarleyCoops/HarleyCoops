@@ -307,16 +307,16 @@ The linked training runs expose reward curves and component metrics. I use these
 <!-- NEWS:START -->
 | Category | Date | Headline |
 |----------|------|----------|
+| Market | Dec 03, 2026 | [Gold jumps almost 3% as bitcoin slides on latest encryption panic](https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html) |
+| Market | Dec 03, 2026 | [Major crypto political donors lend Trump Media $450 million to help repay debt](https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html) |
+| Market | Dec 03, 2026 | [Bitcoin vs. AI: Inside the high-stakes competition for capital](https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html) |
 | Market | Dec 02, 2026 | [Warren Buffett, the billionaire sage of investing, dies at age 96](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) |
 | Market | Dec 01, 2026 | [Gen Z is more likely to bet on sports than invest, poll finds](https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html) |
-| Market | Dec 02, 2026 | [China restricts exports of humanoid robots — and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html) |
-| Market | Nov 30, 2026 | [Bill Ackman sees a ‘bull run’ to end 2026](https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html) |
-| Market | Nov 27, 2026 | [The S&P 500 is in a correction. Bear markets and recessions don't always follow](https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html) |
-| Finance | Dec 03, 2026 | [Tech firms and US warn of urgent encryption threat](https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1) |
-| Finance | Dec 03, 2026 | [Bitcoin tumbles as NSA warning sparks crypto security fears](https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1) |
+| Finance | Dec 03, 2026 | [Jensen Huang admits affair with Nvidia employee in fiery Senate hearing](https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1) |
 | Finance | Dec 03, 2026 | [The unlikely policemen of Wall Street’s new money machine](https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1) |
-| Finance | Dec 03, 2026 | [Buffett family foundations face $8bn annual giveaway](https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1) |
-| Finance | Dec 03, 2026 | [Making up for Elon Musk’s vandalism of foreign aid](https://www.ft.com/content/9d3218e6-88f4-4cc6-81fa-09f21315d26e?syn-25a6b1a6=1) |
+| Finance | Dec 03, 2026 | [A Belgian start-up is now Europe’s most valuable private cyber firm](https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1) |
+| Finance | Dec 03, 2026 | [French government bonds rally on Lisnard polling surge](https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1) |
+| Finance | Dec 03, 2026 | [Tech firms and US warn of urgent encryption threat](https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1) |
 
 <!-- NEWS:END -->
 
