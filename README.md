@@ -307,16 +307,16 @@ The linked training runs expose reward curves and component metrics. I use these
 <!-- NEWS:START -->
 | Category | Date | Headline |
 |----------|------|----------|
-| Market | Dec 03, 2026 | [Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan](https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html) |
+| Market | Dec 04, 2026 | [Top Chinese golf courses shut abruptly in 'biggest scale' crackdown](https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html) |
+| Market | Dec 04, 2026 | [Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan](https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html) |
 | Market | Dec 03, 2026 | [Regulator wants to rein in prediction markets' incentive programs, marketing practices](https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html) |
 | Market | Dec 03, 2026 | [Gold jumps almost 3% as bitcoin slides on latest encryption panic](https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html) |
 | Market | Dec 03, 2026 | [Major crypto political donors lend Trump Media $450 million to help repay debt](https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html) |
-| Market | Dec 03, 2026 | [Bitcoin vs. AI: Inside the high-stakes competition for capital](https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html) |
-| Finance | Dec 03, 2026 | [Banks brace for multibillion-dollar bill to accelerate cyber security overhaul](https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1) |
-| Finance | Dec 03, 2026 | [OpenAI and Anthropic disclosures triggered US encryption warning](https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1) |
-| Finance | Dec 03, 2026 | [Huang hammered by senators over AI chip smuggling and national security](https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1) |
-| Finance | Dec 03, 2026 | [The unlikely policemen of Wall Street’s new money machine](https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1) |
-| Finance | Dec 03, 2026 | [A Belgian start-up is now Europe’s most valuable private cyber firm](https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1) |
+| Finance | Dec 04, 2026 | [Crypto executives see ‘existential’ risk for bitcoin amid encryption threat](https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1) |
+| Finance | Dec 04, 2026 | [OpenAI and Anthropic disclosures triggered US encryption warning](https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1) |
+| Finance | Dec 04, 2026 | [The incredible inefficiency of global trade](https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1) |
+| Finance | Dec 04, 2026 | [Six crucial moments from Nvidia chief Huang’s Senate testimony](https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1) |
+| Finance | Dec 04, 2026 | [Gold has taken a turn for the weird](https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1) |
 
 <!-- NEWS:END -->
 
