@@ -313,10 +313,10 @@ The linked training runs expose reward curves and component metrics. I use these
 | Market | Dec 03, 2026 | [Gold jumps almost 3% as bitcoin slides on latest encryption panic](https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html) |
 | Market | Dec 03, 2026 | [Major crypto political donors lend Trump Media $450 million to help repay debt](https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html) |
 | Finance | Dec 04, 2026 | [Crypto executives see ‘existential’ risk for bitcoin amid encryption threat](https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1) |
+| Finance | Dec 04, 2026 | [AI-led attacks pose ‘significant’ threat to economies, OECD warns](https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1) |
 | Finance | Dec 04, 2026 | [OpenAI and Anthropic disclosures triggered US encryption warning](https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1) |
+| Finance | Dec 04, 2026 | [The humbling of Jensen Huang](https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1) |
 | Finance | Dec 04, 2026 | [The incredible inefficiency of global trade](https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1) |
-| Finance | Dec 04, 2026 | [Six crucial moments from Nvidia chief Huang’s Senate testimony](https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1) |
-| Finance | Dec 04, 2026 | [Gold has taken a turn for the weird](https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1) |
 
 <!-- NEWS:END -->
 
