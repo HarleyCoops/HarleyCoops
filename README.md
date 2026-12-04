@@ -1,4 +1,7 @@
-<!-- Badges + counters (kept at top) -->
+# Christian Harley Cooper, CFA, FRM
+
+Derivatives trader & risk practitioner · open post-training & verifiable RL · trajectory forensics · Canadian sovereign intelligence
+
 <p align="center">
   <a href="https://github.com/HarleyCoops"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-HarleyCoops-111827?logo=github&logoColor=white"></a>
   <a href="https://huggingface.co/HarleyCooper"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-HarleyCooper-ffcc4d?logo=huggingface&logoColor=111827"></a>
@@ -12,7 +15,7 @@
   <img src="https://komarev.com/ghpvc/?username=harleycoops&label=Profile%20views&color=d97757&style=flat" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/HarleyCoops?label=Followers&style=flat&color=111827&logo=github" alt="GitHub followers" />
   <img src="https://img.shields.io/github/stars/HarleyCoops?label=Total%20stars&style=flat&color=111827&logo=github" alt="Total GitHub stars" />
-  <img src="https://img.shields.io/badge/Public%20repos-700%2B-d97757" alt="More than 700 public repos" />
+  <img src="https://img.shields.io/badge/Post--Training%20Brief-Dakota%20%C2%B7%20Cree%20%C2%B7%20RLVR-0b5a6b" alt="Open Post-Training Brief" />
 </p>
 
 <p align="center">
@@ -23,54 +26,210 @@
 
 ## The Short Version
 
-I'm Christian H. Cooper, an **ML engineer working on low-resource language models, reinforcement learning, and agent harnesses**. My main research line is **Dakota and Cree**: turning historical grammars and dictionaries into extracted data, verifiable tasks, reward functions, and models that can be evaluated and corrected.
+I am a **derivatives trader, CFA, and FRM** working at the frontier of complexity and intelligence — running open post-training and verifiable RL experiments across frontier-lab stacks while building a startup lab (**Warre & Vavasour**) whose **Canadian sovereign intelligence systems are already deployed and operating live across the Anthropic ecosystem**.
 
-I also build **[Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim)**, where a mathematical question becomes a visual explanation, and **WorkspaceAlberta Harness**, which connects AI tools to practical work for Canadian businesses and skilled trades. Across these projects, I work on the whole loop: prepare the data, build the system, inspect its failures, and measure what improves.
+A career pricing convexity and auditing risk changes how you read a training run. A smooth scalar reward curve looks just like unhedged mark-to-model PnL: if you do not decompose the ledger by channel, hold out structural regimes, and test how the policy Goodharts partial credit, the headline number will lie to you. My open research applies that discipline to **RLVR environments, multi-turn trajectory forensics, anti-Goodharting rubric design, and verifier-gated parameter repair** — publishing every adapter, negative result, rollout logprob trace, and scoring test in the open.
 
 <table>
   <tr>
-    <td align="center" width="20%"><strong>700+</strong><br/>public repos</td>
-    <td align="center" width="20%"><strong>2,400+</strong><br/>stars on Math-To-Manim</td>
-    <td align="center" width="20%"><strong>17 / 7 / 8</strong><br/>HF models, datasets, Spaces</td>
-    <td align="center" width="20%"><strong>82M+</strong><br/>tokens through one GRPO run</td>
-    <td align="center" width="20%"><strong>Dakota + Cree</strong><br/>low-resource language research</td>
+    <td align="center" width="20%"><strong>3,100+</strong><br/>stars on Math-To-Manim</td>
+    <td align="center" width="20%"><strong>39 / 18 / 25</strong><br/>HF models, datasets, Spaces</td>
+    <td align="center" width="20%"><strong>2</strong><br/>Prime <code>verifiers</code> wheels</td>
+    <td align="center" width="20%"><strong>490K+</strong><br/>anchored RL &amp; trace rows</td>
+    <td align="center" width="20%"><strong>Live in prod</strong><br/>Canadian sovereign Anthropic systems</td>
   </tr>
 </table>
 
-**The engineering behind the projects:**
+**Core focus areas:**
 
-- **Model training & fine-tuning** — GRPO post-training and LoRA experiments on Tinker and Prime Intellect, with model cards, checkpoints, and training logs on Hugging Face and W&B.
-- **Data labeling & dataset engineering** — VLM extraction from archival scans, orthography-preserving labeling, synthetic Q&A expansion, structural holdouts, hash-addressed dataset artifacts with citations intact.
-- **Reward/verifier design** — grammar-derived checks with separate orthography, morphology, and reference-matching scores, so a change in reward can be traced to the scoring code.
-- **Visualization that explains** — Manim render pipelines, RL training-curve dashboards, LiDAR terrain viewers.
+- **Open post-training recipes (`SFT ↔ RLVR`)** — Multi-stage SFT and GRPO pipelines on Thinking Machines Tinker, Prime Intellect `verifiers`, and `TRL + OpenEnv + vLLM`; controlled ablations isolating cold-RL exploration starvation, SFT tool-use forgetting, advantage normalization, and KL anchoring.
+- **Trajectory analysis & rollout forensics** — Token- and logprob-level rollout ledgers, dead-group variance diagnostics, multi-hop tool-use replay, and closed `observe → diagnose → edit → verify` parameter-repair loops over failed episodes.
+- **Rubric grading & anti-Goodharting verifiers** — Hard prerequisite gates, `<think>` span isolation, length-stuffing decay, multi-reference correctness caps, executable morphology checkers (`attested` / `licensed` / `rejected`), and rubric-judge vs. deterministic code-verifier benchmarks.
+- **Sovereign agentic systems & computed simulation** — Production Canadian sovereign intelligence harnesses built on the Anthropic Claude Agent SDK and MCP, alongside [**Math-To-Manim**](https://github.com/HarleyCoops/Math-To-Manim) (3,100+ stars), turning mathematical prompts into numerically integrated film.
 
 ---
 
-## The Movie Wall — Math-To-Manim
+## 1. Open Post-Training Recipes & `SFT ↔ RLVR` Dynamics
 
-**Ask a question → get a visual explanation.** Math-To-Manim works backward through prerequisites, builds a teaching sequence, checks the mathematics, and turns it into a Manim scene for rendering and review.
+[**Dakota1890 (`lexgym`)**](https://github.com/HarleyCoops/Dakota1890) and [**Cree1865**](https://github.com/HarleyCoops/Cree1865) compile public-domain 19th-century Indigenous dictionaries into deterministic, multi-turn RLVR environments (`Dictionary → Extraction → Graph → Mixed SFT → Verifier-Gated GRPO`). Because frontier base models score `0.00–0.05` on these volumes prior to training, zero pretraining contamination clouds the distinction between **lexical memorization**, **held-out rule generalization**, and **multi-hop tool execution**.
 
-I started it on the morning of **January 20, 2025**, the day DeepSeek-R1 was released. The [first project commit](https://github.com/HarleyCoops/Math-To-Manim/commit/09a2f22ec02b0374d38373d28f76c5764a1e9a2e) records 04:24 Mountain Time. GRPO made me think about recursive self-reasoning: could a system check intermediate results and use that feedback to improve its next attempt? Math-To-Manim gave me something concrete to test. [R1's release record](https://huggingface.co/deepseek-ai/DeepSeek-R1/commit/5a56bdbde75a16bdfbf3a8e9c852be3dfcfb8eef) marks the same day.
+<p align="center">
+  <a href="https://github.com/HarleyCoops/Dakota1890/blob/main/docs/TRILLIUM_POST_TRAINING_BRIEF.md">
+    <img src="./Public/pipeline_dictionary_to_rl.png" alt="Compiler pipeline from archival dictionary scan to canonical lexicon graph, mixed SFT, and verifier-backed GRPO" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://colab.research.google.com/github/HarleyCoops/Dakota1890/blob/main/cookbook/dakota1890_chain_walkthrough.ipynb"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg"></a>
+  <a href="https://github.com/HarleyCoops/Dakota1890/blob/main/docs/TRILLIUM_POST_TRAINING_BRIEF.md"><img alt="Post-Training Research Brief" src="https://img.shields.io/badge/Read-Post--Training%20Research%20Brief-0b5a6b"></a>
+  <a href="https://app.primeintellect.ai/dashboard/environments/harleycooper/riggs1890-lexgym"><img alt="Prime Intellect Verifiers" src="https://img.shields.io/badge/Prime%20verifiers-riggs1890--lexgym-7c3aed"></a>
+  <a href="https://huggingface.co/datasets/HarleyCooper/riggs1890-lexgym-traces"><img alt="Full Rollout Traces" src="https://img.shields.io/badge/HF%20Traces-tokens%20%2B%20logprobs-ffcc4d?logo=huggingface&logoColor=111827"></a>
+</p>
+
+### Three empirical post-training findings
+
+1. **Cold RL hits an exploration wall and Goodharts partial credit.** Launching GRPO directly from `Qwen3-30B-A3B` on both Dakota (Riggs 1890) and Cree (Watkins 1865, 800 steps / 102.4k rollouts) produced steadily rising scalar reward (`0.11 → 0.32` in Dakota; `0.15 → 0.31` in Cree) while **true `exact_match` stayed at `0.00–0.03`**. Per-channel ledgers exposed why: with near-zero probability mass over valid stems, 95% of rollout groups carried illusory variance driven entirely by `char_dice` bigram overlap (`0.42–0.62`) and format length (`~0.95`).
+2. **Naive single-turn SFT teaches the lexicon (`3% → 53%`) but wipes out tool use (`79% → 3%`).** Three supervised passes over `56,120` single-turn dictionary rows gave `Qwen3.5-4B` and `Qwen3.6-35B` lexical support, but taught the policy to emit immediate `ANSWER:` completions on every prompt — collapsing multi-turn `LOOKUP:` tool invocation.
+3. **Separating what SFT and GRPO own solves both for under $40:**
+   - **Data-side cure — Turn-Split Mixed-Trajectory SFT (`Inkling-2-Small`, $33.70 on Tinker):** Synthesizing `3,000` 1-hop and `2,447` 2-hop `LOOKUP:` episodes directly from the dictionary index (verified to score `1.0`, split into `69,461` per-assistant-turn rows so train and inference prefixes match identically) lifted memory recall from **`3.0%` to `83.5%`**, reached **`81.6%`** on unseen held-out word families, held 1-hop and 2-hop tool lookup at **`100%`**, and compressed median evaluation output **55×** (`730 → 11` tokens).
+   - **RL-side cure — Post-SFT GRPO Recovery & Wave 1 Ablations (`Qwen3.5-4B`, $1.12 RL after $3.61 SFT):** Starting from a word-only SFT checkpoint whose tool lookup had collapsed to `0.00`, **30 steps of GRPO** (`32 × 8` rollouts) recovered 1-hop `LOOKUP:` to **`0.85`** (`100%` target entry visited), 2-hop lookup to **`0.63`**, and nearly doubled held-out POS accuracy (`0.38 → 0.73`). Live Wave 1 GRPO arms (`--rl-arm {baseline, a1, a2, c1}`) test gated rewards (dropping `char_dice` from the gradient), damped advantage scaling (`σ_min = 0.25`), and Stage-1 KL anchoring (`kl_penalty_coef = 0.05`).
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/HarleyCoops/Dakota1890/blob/main/docs/TRILLIUM_POST_TRAINING_BRIEF.md">
+        <img src="./Public/sft_to_rl_ablation_matrix.png" alt="Ablation matrix and replicated RLVR Goodharting across Dakota 1890 and Cree 1865" width="100%" />
+      </a>
+      <p align="center"><strong>SFT → RLVR ablation &amp; Goodharting diagnostics</strong> — separating memory, unseen-family rules, and multi-hop lookup.</p>
+    </td>
+    <td width="50%">
+      <a href="https://huggingface.co/HarleyCooper/Inkling-2-Small-Riggs1890-lexgym">
+        <img src="./Public/learning_curve.png" alt="Recall and lookup scores across SFT passes on Inkling 2 Small vs Qwen models" width="100%" />
+      </a>
+      <p align="center"><strong>Memorization vs. generalization by pass</strong> — structural rules saturate in Pass 1 (<code>0.814</code>); Passes 2–3 buy lexical recall (<code>0.835</code>).</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 2. Trajectory Analysis, Rollout Forensics & Recursive Parameter Repair
+
+Scalar benchmarks hide *how* an agent or policy fails. Across language gyms and control environments, I publish full episode trajectories and build closed diagnostic loops that map observed rollout failures to tested interventions.
+
+| Research line | Trajectory & verification mechanics | Public artifacts & honest audit readouts |
+|---|---|---|
+| [**FailureIsAllYouNeed**](https://github.com/HarleyCoops/FailureIsAllYouNeed) &amp; [**weight-space-breakout-pipeline**](https://github.com/HarleyCoops/weight-space-breakout-pipeline) | Closed **`observe → diagnose → edit → verify`** loop: inspect a failed episode trace, equip an editor agent with numerical tools to propose sparse weight edits, and gate promotion on independent replay + 1,024-seed evaluation. | [Qualified repair weights](https://huggingface.co/HarleyCooper/weight-space-breakout-qualified-repair-01) · [Live Space](https://huggingface.co/spaces/HarleyCooper/weight-space-breakout-qualified-repair-demo-01) · [W&amp;B run](https://wandb.ai/christian-cooper-us/weight-space-breakout/runs/7a31ec5872dd3f77) · [Eval dataset](https://huggingface.co/datasets/HarleyCooper/failure-is-all-you-need-evaluations). Documents a critical **eval-mode trap**: a 3-parameter patch improved *sampled-action* audit return while collapsing post-hoc *greedy* play (`10.25 → 1.57`), alongside preserved 123-turn editor stall traces. |
+| **Recursive Self-Improvement Trajectories** (`MinAtar Asterix` &amp; `Grid-Policy MLP`) | Multi-generation recursive self-improvement under strict seed hygiene: dev/gate seeds drive candidate selection, regressions enter fixed-label memory, all failed candidates are retained, and fresh final audit seeds (`110000–110511`) remain untouched until selection ends. | Datasets: [`asterix-recursive-trajectories-01..04`](https://huggingface.co/datasets/HarleyCooper/asterix-recursive-trajectories-04) (2,300+ Hub downloads) · [`grid-policy-mlp-self-improved-trajectories`](https://huggingface.co/datasets/HarleyCooper/grid-policy-mlp-self-improved-trajectories) · Checkpoints: [`asterix-self-improved-04`](https://huggingface.co/HarleyCooper/asterix-self-improved-04) · [Protocol spec](https://github.com/HarleyCoops/FailureIsAllYouNeed/blob/f8b58a101f170dabed789acd1df5ab38cff7ad24/docs/ASTERIX_AVERAGE_RETURN.md). |
+| **Token- &amp; Logprob-Level Rollout Ledgers (`lexgym`)** | Every SFT/GRPO eval and smoke pass exports per-rollout token IDs, per-token logprobs, multi-turn `LOOKUP:` trajectories, and decomposed reward channels; patched a `tinker-cookbook` 0.6.1 bug where filtering constant-reward groups (`remove_constant_reward_groups=True`) misaligned per-task attribution. | [`riggs1890-lexgym-traces`](https://huggingface.co/datasets/HarleyCooper/riggs1890-lexgym-traces) (`traced_eval`, `7,696` pilot train rollouts, [`rl-smoke-800tok`](https://huggingface.co/datasets/HarleyCooper/riggs1890-lexgym-traces/tree/main/rl_smoke_2026_11_13/qwen3.5-4b/rl-smoke-800tok)) · [`riggs1890-verifier-loop`](https://huggingface.co/datasets/HarleyCooper/riggs1890-verifier-loop). |
+| [**RailroadHarness**](https://github.com/HarleyCoops/RailroadHarness) (`AsyncGRPO + TRL + OpenEnv`) | Adapts OpenCode agent harness training (`TRL` + `OpenEnv` + `vLLM` NCCL weight sync) from code generation to multi-step procedural rulebooks: the agent navigates rules, writes `answer.txt` in a sandbox, and receives deterministic held-out verification. | [RailroadHarness repo](https://github.com/HarleyCoops/RailroadHarness) · [`volume2gym-railroad-1959-repaired`](https://huggingface.co/datasets/HarleyCooper/volume2gym-railroad-1959-repaired) · [`railroad-1959-v2`](https://huggingface.co/datasets/HarleyCooper/railroad-1959-v2). |
+
+---
+
+## 3. Rubric Grading, Anti-Goodharting Gates & Environment Compilers
+
+Early GRPO runs taught a sharp lesson: **linearly summing soft rubric channels invites the policy to farm the cheapest channel.** Modern verifiers in `lexgym/scoring.py`, `lexgym/rules.py`, and [**volume2gym**](https://github.com/HarleyCoops/volume2gym) enforce hard necessary-condition gates, unit-tested against scripted exploit policies in CI:
+
+```python
+# Anti-Goodharting pattern (lexgym/scoring.py + Cree v0.2.0 multi-reference rubric):
+# 1. Extract ONLY the final ANSWER: span outside <think>...</think> (unclosed CoT -> 0.0)
+# 2. Enforce hard prerequisite gates before paying any partial credit
+# 3. Cap surface shaping strictly below true lexical or rule satisfaction
+
+span = extract_final_answer_outside_think(completion)  # CoT target echo scores 0.0
+if span is None or not passes_alphabet_and_letter_gate(span, prompt):
+    return 0.0
+
+length_guard = min(1.0, 3.0 * len(gold) / max(len(span), 1)) if len(span) > 24 else 1.0
+if span in accepted_two_witness_references:            # verified across both dictionary halves
+    return 1.0 * length_guard                          # anti-stuffing decay above 3x gold length
+
+# Diagnostic shaping (capped <= 0.25 in Cree v0.2.0; ablated to 0.0 in Dakota GRPO Arm A1)
+return min(0.25, surface_shaping(span, gold)) * length_guard
+```
+
+### Eight concrete reward exploits caught & closed
+
+| Failure / exploit observed in RL rollouts | Deterministic defense enforced in CI (`tests/test_lexgym.py`) |
+|---|---|
+| **CoT target echoing (`<think>`)** | Scorer strips `<think>...</think>` and scores only text after the final `ANSWER:`; unclosed reasoning blocks score `0.0`. |
+| **Candidate dumping / word stuffing** | Completions exceeding `3×` gold length (`>24` chars) decay smoothly by `3 / ratio`. |
+| **Syllable letter mutation (`ŋ → n`)** | `syllabify` enforces a strict `letters_ok` prerequisite gate; changing a single character zeroes boundary and stress partial credit. |
+| **Empty-affix free credit** | Eliminated a legacy rubric floor that paid `1.0` when `required_affixes=[]` across `10,062` rows. |
+| **Prompt hint echo** | Stripped `520` prompt pattern leaks; scripted prompt-echo policies verified to score `0.0`. |
+| **Single-direction OCR noise** | `en_to_dak` accepts only the `5,279` two-witness forms independently attested in *both* halves of Riggs (1890), quarantining `1,494` `n/ŋ` near-matches. |
+| **Morphological stem leakage** | Connected-component split over `derived_from` links holds out **10% of entire word families** (`12,135` families; zero stem overlap asserted by `pytest`). |
+| **Licensing vs. attestation conflation** | `lexgym/rules.py` (`17` learned edits explaining `73.6%` of unseen-family inflections) triages candidates into `attested` (gold), `licensed` (isolated SFT hypothesis, never promoted to gold), and `rejected` — catching `98` `é → ć` VLM extraction bugs in gold data. |
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/HarleyCoops/Dakota1890">
+        <img src="./Public/entry_lifecycle_trace.png" alt="Single word family trace across all five pipeline stages" width="100%" />
+      </a>
+      <p align="center"><strong>Traceability to the scan page</strong> — every reward signal reconciles back to a cited headword, connected family, and split contract.</p>
+    </td>
+    <td width="50%">
+      <a href="https://wandb.ai/christian-cooper-us/thinking-machines-qwen3-30b/runs/hda2wqhl">
+        <img src="./Public/cree_full_run_dashboard.png" alt="Cree1865 800-step GRPO reward ledger on Qwen3-30B-A3B" width="100%" />
+      </a>
+      <p align="center"><strong>Cree1865 800-step diagnostic ledger</strong> — 490,280 anchored prompt variants under multi-reference correctness gating.</p>
+    </td>
+  </tr>
+</table>
+
+### Generalizing beyond dictionaries: `volume2gym` & Railroad 1959
+
+[**volume2gym**](https://github.com/HarleyCoops/volume2gym) generalizes the compiler to procedural manuals and regulatory rulebooks, emitting hash-addressed knowledge units, **six adversarial & operational task families** (`standard_operation`, `edge_case`, `conflict_resolution`, `exception_handling`, `violation_check`, `adversarial_distractor`), grouped holdouts, and SFT/GRPO exports. On the 1959 *Consolidated Code of Operating Rules* (**117 pages → 536 rules → 2,708 scenarios**), it powers deterministic code verifiers ([`RailroadHarness`](https://github.com/HarleyCoops/RailroadHarness)), LoRA checkpoints ([`Qwen3-4B-RailRoadEngineer1959`](https://huggingface.co/HarleyCooper/Qwen3-4B-RailRoadEngineer1959), [`qwen3-0.6b-railroad-1959-sft`](https://huggingface.co/HarleyCooper/qwen3-0.6b-railroad-1959-sft)), and learned rubric-judge GRPO experiments ([`railroad-judge-grpo-4b`](https://huggingface.co/HarleyCooper/railroad-judge-grpo-4b)).
+
+---
+
+## 4. Canadian Sovereign Intelligence — Deployed Across the Anthropic Ecosystem
+
+Alongside open post-training research, I build and operate **Canadian sovereign intelligence systems** through **Warre & Vavasour** — production agentic infrastructure already deployed and working across the **Anthropic ecosystem** for Canadian industrial operators, fabricators, and decision-makers:
+
+- **Anthropic-native production harnesses:** Built on the **Claude Agent SDK** and **Model Context Protocol (MCP)**, pairing dedicated onsite edge terminals (connected over Tailscale) with explicit Canadian data-routing, provenance boundaries, and domain connectors across federal and provincial procurement (`CanadaBuys`, `Alberta Purchasing Connection`) and technical operations.
+- **Two-clock reviewed self-improvement in the wild:** Production workspaces strictly separate *task execution* from *procedure updates*. Operator corrections generate auditable diffs, verification checks, and human-gated skill revisions rather than silent prompt drift or unauthorized training leakage.
+- **Open-source agentic sandboxes & tooling:** Public building blocks include [**RalphOnAShelf**](https://github.com/HarleyCoops/RalphOnAShelf) (Claude Agent SDK running inside isolated E2B sandboxes), [**Agent2Agent**](https://github.com/HarleyCoops/Agent2Agent), and [**AlbertaWorkspaceAgent**](https://github.com/HarleyCoops/AlbertaWorkspaceAgent).
+
+---
+
+## 5. Cross-Volume Archive Lineage — Dakota (1890), Cree (1865), Ktunaxa (1884)
+
+One portable compiler tested across three public-domain historical witnesses, pairing auditable source fidelity ("fluent to the dictionary") with **OCAP® / CARE** governance so contemporary speakers hold final authority over Stage-2 corrections:
+
+<table>
+  <tr>
+    <td width="33%">
+      <a href="https://github.com/HarleyCoops/Cree1865"><img src="./Public/cree-title.jpg" alt="Title page of Watkins' 1865 Dictionary of the Cree Language" width="100%" /></a>
+      <p align="center"><strong>Cree1865</strong> — Watkins' 1865 dictionary, 19,560 entries → 490,280 anchored RL rows</p>
+    </td>
+    <td width="33%">
+      <a href="https://github.com/HarleyCoops/Cree1865"><img src="./Public/cree-orthography.jpg" alt="Macro of Cree diacritical marks in 1865 letterpress" width="100%" /></a>
+      <p align="center"><strong>Orthography as signal</strong> — diacritics &amp; multi-variant headwords verified in code</p>
+    </td>
+    <td width="33%">
+      <a href="https://github.com/HarleyCoops/Cree1865"><img src="./Public/cree-two-directions.jpg" alt="Diptych: English-to-Cree and Cree-to-English dictionary directions" width="100%" /></a>
+      <p align="center"><strong>Two-witness cross-check</strong> — forward &amp; reverse halves audit VLM extraction</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/HarleyCoops/Dakota1890"><img src="./Public/dakota-grammar.jpg" alt="Riggs 1890 Grammar and Dictionary of the Dakota Language scan" width="100%" /></a>
+      <p align="center"><strong>Dakota1890 (Riggs 1890)</strong> — 24,224 entries, 12,135 word families, 68,911 RL tasks</p>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/HarleyCoops/Dakota1890"><img src="./Public/dawson-map.jpg" alt="Dawson's historical survey map of Indigenous territories" width="100%" /></a>
+      <p align="center"><strong>Next systems test: Tolmie &amp; Dawson (1884)</strong> — ultra-sparse Ktunaxa (language isolate) comparative tables</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 6. The Movie Wall — Math-To-Manim (3,100+ Stars)
+
+**Ask a question → get computed mathematical film.** Started on the morning of **January 20, 2025** ([first commit 04:24 MT](https://github.com/HarleyCoops/Math-To-Manim/commit/09a2f22ec02b0374d38373d28f76c5764a1e9a2e), hours alongside DeepSeek-R1's release) to test recursive prerequisite discovery and code-verified visual reasoning. Nothing keyframed — every frame is numerically integrated, simulated, or derived, and failed renders now feed multi-stage RL verification experiments ([experiment notes](https://github.com/HarleyCoops/Math-To-Manim/blob/main/docs/PRIME_INTELLECT_RL.md)).
 
 <table>
   <tr>
     <td width="33%">
       <a href="https://github.com/HarleyCoops/Math-To-Manim">
-        <img src="./Public/mtm-traitor-axis.gif" alt="The Traitor Axis — Dzhanibekov T-handle tumbling, RK4-integrated Euler equations, polhode loops on the angular-momentum sphere" width="100%" />
+        <img src="./Public/mtm-traitor-axis.gif" alt="The Traitor Axis — Dzhanibekov T-handle tumbling, RK4-integrated Euler equations" width="100%" />
       </a>
-      <p align="center"><strong>The Traitor Axis</strong><br/>Rigid-body chaos from RK4 integration — predicted flip at 3.4 s, simulated at 3.5 s.</p>
+      <p align="center"><strong>The Traitor Axis</strong><br/>Rigid-body chaos via RK4 integration — predicted flip at 3.4 s, simulated at 3.5 s.</p>
     </td>
     <td width="33%">
       <a href="https://github.com/HarleyCoops/Math-To-Manim/tree/main/docs/showcase">
-        <img src="./Public/mtm-last-day.gif" alt="The Last Day — one continuous 3D take from eigenmodes through torus, helicoid, catenoid, to a Lorenz attractor" width="100%" />
+        <img src="./Public/mtm-last-day.gif" alt="The Last Day — continuous 3D take from eigenmodes to Lorenz attractor" width="100%" />
       </a>
-      <p align="center"><strong>The Last Day</strong><br/>One continuous 3D take: sphere → torus → helicoid → catenoid → Lorenz.</p>
+      <p align="center"><strong>The Last Day</strong><br/>Continuous 3D manifold take: sphere → torus → helicoid → catenoid → Lorenz.</p>
     </td>
     <td width="33%">
       <a href="https://github.com/HarleyCoops/Math-To-Manim/tree/main/docs/showcase">
-        <img src="./Public/mtm-vortex.gif" alt="Vortex Leapfrog — two vortex rings leapfrogging, simulated live by Biot-Savart integration" width="100%" />
+        <img src="./Public/mtm-vortex.gif" alt="Vortex Leapfrog — two vortex rings simulated live by Biot-Savart integration" width="100%" />
       </a>
-      <p align="center"><strong>Vortex Leapfrog</strong><br/>Two rings leapfrogging, simulated live by Biot-Savart integration.</p>
+      <p align="center"><strong>Vortex Leapfrog</strong><br/>Two vortex rings leapfrogging via live Biot-Savart integration.</p>
     </td>
   </tr>
   <tr>
@@ -84,289 +243,83 @@ I started it on the morning of **January 20, 2025**, the day DeepSeek-R1 was rel
     </td>
     <td width="33%">
       <img src="./Public/vol-surface.gif" alt="Animated options volatility surface" width="100%" />
-      <p align="center"><strong>Volatility surface</strong> — options intuition in motion</p>
+      <p align="center"><strong>Implied volatility surface</strong> — derivatives convexity in motion</p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://github.com/HarleyCoops/Math-To-Manim"><img alt="Math-To-Manim" src="https://img.shields.io/badge/Math--To--Manim-2.4k%20stars-d97757?logo=github&logoColor=white"></a>
-  <a href="https://github.com/HarleyCoops/KimiK3Manim"><img alt="KimiK3Manim" src="https://img.shields.io/badge/KimiK3Manim-agent%20swarm%20renders-111827"></a>
+  <a href="https://github.com/HarleyCoops/Math-To-Manim"><img alt="Math-To-Manim" src="https://img.shields.io/badge/Math--To--Manim-3.1k%2B%20stars-d97757?logo=github&logoColor=white"></a>
+  <a href="https://github.com/HarleyCoops/KimiK3Manim"><img alt="KimiK3Manim" src="https://img.shields.io/badge/KimiK3Manim-140%2B%20stars%20%C2%B7%20agent%20swarm%20renders-111827"></a>
   <a href="https://github.com/HarleyCoops/Math-To-Manim/tree/main/docs/showcase"><img alt="Full showcase" src="https://img.shields.io/badge/Full%20motion%20showcase-30%2B%20films-0ea5e9"></a>
 </p>
 
-**Still in progress:** I am using Math-To-Manim as an RL experiment, turning failed scenes and repair attempts into training tasks. Cheap code checks guide rollouts; rendered frames provide slower evaluation. Inference-time revision and RL weight updates are separate steps, and I am still working on the connection between them. [Read the experiment notes](https://github.com/HarleyCoops/Math-To-Manim/blob/main/docs/PRIME_INTELLECT_RL.md).
-
 ---
 
-## The Training Lab — Dakota, Cree, and GRPO
+## 7. Open Checkpoints, Traces, Environments & Tooling
 
-**Can a historical language volume provide enough structure to start a useful training loop?**
+### Selected models & RL runs on Hugging Face & W&B
 
-[**Dakota1890**](https://github.com/HarleyCoops/Dakota1890) starts with Riggs' 1890 grammar and dictionary: preserve the orthography, extract rules, generate tasks, and score outputs against explicit constraints. The experiments have progressed from a 0.6B model to a 35B GRPO adapter.
-
-[**Cree1865**](https://github.com/HarleyCoops/Cree1865) tests the approach on Watkins' 1865 dictionary, with synthetic bilingual Q&A, a Cree-specific verifier, and LoRA training through Tinker. Its 800-step run, model card, and inference demo are linked below.
-
-The shared idea is **grammar as a reward function**. I log the scoring components separately to see what the model is learning and where the verifier falls short. A higher score on source-derived tasks does not establish fluency; speaker-led evaluation and correction remain the next stage I want to develop.
-
-**Now building:** [Baguettotron-Dakota1890](https://github.com/HarleyCoops/Baguettotron-Dakota1890) connects the Dakota1890 morphology gym to a GRPO fine-tuning stack for PleIAs/Baguettotron.
-
-One Dakota reward formulation illustrates the component breakdown; the Cree verifier uses its own rubric.
-
-```python
-reward = (
-    0.4 * character_preservation +   # orthography: ŋ š ć ḣ preserved?
-    0.4 * affix_accuracy +           # morphology: correct affixes applied?
-    0.2 * semantic_correctness       # semantics: meaning vs. ground truth
-) * difficulty_multiplier            # curriculum weight, 1.0x → 2.0x
-```
-
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://huggingface.co/HarleyCooper/Qwen3.6-35B-A3B-Dakota1890-GRPO"><img src="./Public/wandb-qwen36-dashboard.png" alt="W&B dashboard — Dakota1890 Qwen3.6-35B GRPO run, reward channels restored" width="100%" /></a>
-      <p align="center"><strong>Qwen3.6-35B Dakota GRPO</strong> — 82.05M tokens, composite reward climbing, ledger audit flat at zero.</p>
-    </td>
-    <td width="50%">
-      <a href="https://wandb.ai/christian-cooper-us"><img src="./Public/wandb-qwen36-reward.png" alt="Composite reward progression across the 35B Dakota run" width="100%" /></a>
-      <p align="center"><strong>Reward progression</strong> — every channel logged per step on Weights &amp; Biases.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/HarleyCoops/Qwen3-RailroadEngineer1959-RL"><img src="./Public/wandb-rr-dashboard.png" alt="Railroad Engineer 1959 RL training dashboard" width="100%" /></a>
-      <p align="center"><strong>Railroad Engineer 1959</strong> — a rulebook becomes a training environment.</p>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/HarleyCoops/nanochatAquaRat"><img src="./Public/aquarat-training.png" alt="nanochat AQuA-RAT algebra reasoning training curves" width="100%" /></a>
-      <p align="center"><strong>nanochat × AQuA-RAT</strong> — small-model algebra reasoning, end-to-end RL.</p>
-    </td>
-  </tr>
-</table>
-
-### Published model runs
-
-| Model | Params | Method | Reported run result |
-|---|---:|---|---|
-| [Laguna-XS.2-Adaption-Dakota-QA-GRPO](https://huggingface.co/HarleyCooper/Laguna-XS.2-Adaption-Dakota-QA-GRPO) | XS | GRPO, Prime Hosted Training | Reward **0.283 → 0.433**, char-F1 **0.327 → 0.635** |
-| [Qwen3.6-35B-A3B-Dakota1890-GRPO](https://huggingface.co/HarleyCooper/Qwen3.6-35B-A3B-Dakota1890-GRPO) | 35B | GRPO, Tinker | **82.05M tokens**, audited reward channels |
-| [Cree1865](https://huggingface.co/HarleyCooper/Cree1865) | 30B-A3B | Modified GRPO, Tinker | 800-step synthetic-expansion run, [live W&B](https://wandb.ai/christian-cooper-us/thinking-machines-qwen3-30b/runs/hda2wqhl) |
-| [Qwen3-4B-RailRoadEngineer1959](https://huggingface.co/HarleyCooper/Qwen3-4B-RailRoadEngineer1959) | 4B | LoRA, volume2gym lineage | Rulebook-compiled task families |
-| [Qwen3-0.6B-Dakota-Grammar-RL-400](https://huggingface.co/HarleyCooper/Qwen3-0.6B-Dakota-Grammar-RL-400) | 0.6B | GRPO, Prime Intellect | 400 steps, **+150% reward**, 97.9% morphology accuracy |
-| [nanochat-AquaRat](https://huggingface.co/HarleyCooper/nanochat-AquaRat) | nano | RL, AQuA-RAT | GSM8K-style → multiple-choice algebra |
-
-<p align="center">
-  <a href="https://github.com/HarleyCoops/Math-To-Manim"><img src="https://github-readme-stats.vercel.app/api/pin/?username=harleycoops&repo=Math-To-Manim&theme=react&hide_border=true" alt="Math-To-Manim GitHub card" /></a>
-  <a href="https://github.com/HarleyCoops/Dakota1890"><img src="https://github-readme-stats.vercel.app/api/pin/?username=harleycoops&repo=Dakota1890&theme=react&hide_border=true" alt="Dakota1890 GitHub card" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/HarleyCoops/volume2gym"><img src="https://github-readme-stats.vercel.app/api/pin/?username=harleycoops&repo=volume2gym&theme=react&hide_border=true" alt="volume2gym GitHub card" /></a>
-  <a href="https://github.com/HarleyCoops/Cree1865"><img src="https://github-readme-stats.vercel.app/api/pin/?username=harleycoops&repo=Cree1865&theme=react&hide_border=true" alt="Cree1865 GitHub card" /></a>
-</p>
-
----
-
-## Data Labeling & Dataset Engineering — Book → Gym → Model
-
-[**volume2gym**](https://github.com/HarleyCoops/volume2gym) develops the broader engineering idea: turn structured source material into cited knowledge units, training tasks, and executable checks. It supports six task families, grouped holdouts, reward ledgers, and SFT/GRPO exports, with hashes that make changes to artifacts detectable.
-
-| Task family the compiler emits | What it tests |
-|---|---|
-| `standard_operation` | Correct ordinary application |
-| `edge_case` | Boundary conditions and missing facts |
-| `conflict_resolution` | Compatible resolution of constraints |
-| `exception_handling` | Exception triggers vs. normal boundaries |
-| `violation_check` | Missing requirements, forbidden actions, bad order |
-| `adversarial_distractor` | Rejection of plausible but unsupported instructions |
-
-The 1959 *Consolidated Code of Operating Rules* lineage: **536 extracted rules → 2,708 scenarios** → gym → [Qwen3-4B adapter](https://huggingface.co/HarleyCooper/Qwen3-4B-RailRoadEngineer1959) → [Rule 99 contract fixture](https://huggingface.co/datasets/HarleyCooper/volume2gym-railroad-1959) on Hugging Face.
-
-### Labeled datasets on the Hub
-
-| Dataset | What it is | Shape |
+| Artifact | Scale & Stack | Verified readout |
 |---|---|---|
-| [adaption-dakota-english-qa](https://huggingface.co/datasets/HarleyCooper/adaption-dakota-english-qa) | Remastered Dakota–English QA for instruction tuning & GRPO | 1,953 examples |
-| [dakota-bilingual-qa](https://huggingface.co/datasets/HarleyCooper/dakota-bilingual-qa) | Bilingual QA pairs from the 1890 dictionary | 2,445 examples, train/val |
-| [volume2gym-railroad-1959](https://huggingface.co/datasets/HarleyCooper/volume2gym-railroad-1959) | Rule 99 artifact-contract fixture with ledgers | 6 train / 1 held-out |
+| [`Inkling-2-Small-Riggs1890-lexgym`](https://huggingface.co/HarleyCooper/Inkling-2-Small-Riggs1890-lexgym) | `Inkling-2-Small`, Tinker Mixed SFT | **83.5% recall**, **81.6% unseen-family rules**, **100% 1-hop/2-hop lookup**, 55× token compression |
+| [`Qwen3.5-4B-Riggs1890-lexgym-pilot`](https://huggingface.co/HarleyCooper/Qwen3.5-4B-Riggs1890-lexgym-pilot) | `4B`, Tinker SFT → GRPO | 30 GRPO steps recover collapsed lookup **`0.00 → 0.85`** ([W&amp;B `0zl8gdkw`](https://wandb.ai/christian-cooper-us/riggs1890-lexgym/runs/0zl8gdkw)) |
+| [`Qwen3.6-35B-A3B-Dakota1890-GRPO`](https://huggingface.co/HarleyCooper/Qwen3.6-35B-A3B-Dakota1890-GRPO) | `35B-A3B`, Tinker GRPO | **82.05M tokens**, per-step decomposed channel ledger |
+| [`Cree1865`](https://huggingface.co/HarleyCooper/Cree1865) | `30B-A3B`, Tinker GRPO | 800-step synthetic-expansion diagnostic ([live W&amp;B `hda2wqhl`](https://wandb.ai/christian-cooper-us/thinking-machines-qwen3-30b/runs/hda2wqhl) · [report](https://wandb.ai/christian-cooper-us/thinking-machines-qwen3-30b/reports/Cree1865-Synthetic-Expansion-V1-Explained-Dashboard--VmlldzoxNzM1MDY2MQ==)) |
+| [`weight-space-breakout-qualified-repair-01`](https://huggingface.co/HarleyCooper/weight-space-breakout-qualified-repair-01) | Policy MLP, Prime + HF Jobs | Tool-assisted sparse weight repair; sampled improvement vs. greedy regression audited |
+| [`Qwen3-4B-RailRoadEngineer1959`](https://huggingface.co/HarleyCooper/Qwen3-4B-RailRoadEngineer1959) &amp; [`railroad-judge-grpo-4b`](https://huggingface.co/HarleyCooper/railroad-judge-grpo-4b) | `4B`, LoRA / Judge GRPO | 270 held-out rulebook scenarios; format compliance `0.37% → 100%` |
+| [`smolThinker-.5B`](https://github.com/HarleyCoops/smolThinker-.5B) &amp; [`nanochat-AquaRat`](https://huggingface.co/HarleyCooper/nanochat-AquaRat) | `0.5B` / `nano`, RL | Compact mathematical reasoning on `OpenR1-Math-220k` and `AQuA-RAT` |
 
-<p align="center">
-  <img src="./Public/research-map.svg" alt="Research and build map connecting sources, datasets, model runs, and public demos" width="100%" />
-</p>
+### Datasets, rollout traces & live interactive Spaces
 
----
-
-## The Archive — The Sources Behind Dakota and Cree
-
-The scans are part of the engineering problem. Diacritics, variant spellings, and dictionary direction matter when text becomes training data. I use VLM extraction and synthetic Q&A to create more tasks from the relationships recorded in each source, while keeping the distinction between extracted material and generated examples.
-
-These historical books are starting points. They cannot capture a living language on their own. The correction loop I want to build retains the prompt, the model's answer, and a speaker's correction with the context that explains the mistake.
-
-<table>
-  <tr>
-    <td width="33%">
-      <a href="https://github.com/HarleyCoops/Cree1865"><img src="./Public/cree-title.jpg" alt="Title page of Watkins' 1865 Dictionary of the Cree Language" width="100%" /></a>
-      <p align="center"><strong>Cree1865</strong> — Watkins' 1865 dictionary, 98 pages sampled</p>
-    </td>
-    <td width="33%">
-      <a href="https://github.com/HarleyCoops/Cree1865"><img src="./Public/cree-orthography.jpg" alt="Macro of Cree diacritical marks in 1865 letterpress" width="100%" /></a>
-      <p align="center"><strong>The marks that make it Cree</strong> — diacritics as verifiable signal</p>
-    </td>
-    <td width="33%">
-      <a href="https://github.com/HarleyCoops/Cree1865"><img src="./Public/cree-two-directions.jpg" alt="Diptych: English-to-Cree and Cree-to-English dictionary directions" width="100%" /></a>
-      <p align="center"><strong>Two directions</strong> — English→Cree and Cree→English</p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3" align="center">
-      <a href="https://github.com/HarleyCoops/Dakota1890"><img src="./Public/dakota-grammar.jpg" alt="Riggs 1890 Grammar and Dictionary of the Dakota Language scan" width="50%" /></a>
-      <p align="center"><strong>Dakota1890</strong> — Riggs' 1890 grammar: 1,497 rules → 10,576 verifiable tasks</p>
-    </td>
-  </tr>
-</table>
-
-| Project | Source volume | Public artifacts |
+| Hub dataset / trace archive | Contents | Live Space / installable environment |
 |---|---|---|
-| [Dakota1890](https://github.com/HarleyCoops/Dakota1890) | Riggs 1890 *Grammar & Dictionary of the Dakota Language* | [Baguettotron GRPO stack](https://github.com/HarleyCoops/Baguettotron-Dakota1890) · [35B adapter](https://huggingface.co/HarleyCooper/Qwen3.6-35B-A3B-Dakota1890-GRPO) · [Laguna run card](https://huggingface.co/HarleyCooper/Laguna-XS.2-Adaption-Dakota-QA-GRPO) |
-| [Cree1865](https://github.com/HarleyCoops/Cree1865) | Watkins 1865 *Dictionary of the Cree Language* | [HF model](https://huggingface.co/HarleyCooper/Cree1865) · [W&B run](https://wandb.ai/christian-cooper-us/thinking-machines-qwen3-30b/runs/hda2wqhl) · [explained dashboard](https://wandb.ai/christian-cooper-us/thinking-machines-qwen3-30b/reports/Cree1865-Synthetic-Expansion-V1-Explained-Dashboard--VmlldzoxNzM1MDY2MQ==) · [inference Space](https://huggingface.co/spaces/HarleyCooper/Cree1865-Tinker-Inference) |
-| [Railroad Engineer 1959](https://github.com/HarleyCoops/Qwen3-RailroadEngineer1959-RL) | 1959 *Consolidated Code of Operating Rules* | [Qwen3-4B LoRA](https://huggingface.co/HarleyCooper/Qwen3-4B-RailRoadEngineer1959) · [dataset fixture](https://huggingface.co/datasets/HarleyCooper/volume2gym-railroad-1959) |
+| [`riggs1890-lexicon-graph`](https://huggingface.co/datasets/HarleyCooper/riggs1890-lexicon-graph) | 24,224 entries, 12,135 families, 68,911 RL tasks | [`riggs1890-lexgym` Space](https://huggingface.co/spaces/HarleyCooper/riggs1890-lexgym) · `prime env install harleycooper/riggs1890-lexgym` |
+| [`riggs1890-lexgym-traces`](https://huggingface.co/datasets/HarleyCooper/riggs1890-lexgym-traces) | Full token IDs, logprobs, and 7,696+ rollout summaries | [`riggs1890-rule-checker` Space](https://huggingface.co/spaces/HarleyCooper/riggs1890-rule-checker) |
+| [`asterix-recursive-trajectories-01..04`](https://huggingface.co/datasets/HarleyCooper/asterix-recursive-trajectories-04) | 4 generations of recursive RL trajectories &amp; candidate audits | [`asterix-recursive-learning-04` Space](https://huggingface.co/spaces/HarleyCooper/asterix-recursive-learning-04) |
+| [`failure-is-all-you-need-evaluations`](https://huggingface.co/datasets/HarleyCooper/failure-is-all-you-need-evaluations) | 1,024-seed Breakout parameter-repair evaluation records | [`weight-space-breakout-qualified-repair-demo-01`](https://huggingface.co/spaces/HarleyCooper/weight-space-breakout-qualified-repair-demo-01) |
+| [`volume2gym-railroad-1959-repaired`](https://huggingface.co/datasets/HarleyCooper/volume2gym-railroad-1959-repaired) | Cited 1959 railroad rule scenarios &amp; artifact contracts | [`Cree1865-Tinker-Inference` Space](https://huggingface.co/spaces/HarleyCooper/Cree1865-Tinker-Inference) · `prime env install harleycooper/cree1865-dictionary-qa` |
+| [`Stoney10kRL`](https://huggingface.co/datasets/HarleyCooper/Stoney10kRL) | 8,000 train / 2,000 val Stoney Nakoda RL package | [`AskAboutCIL` Space](https://huggingface.co/spaces/HarleyCooper/AskAboutCIL) |
 
-Handwriting and OCR lineage runs through the repo list too — [PyLaia](https://github.com/HarleyCoops/PyLaia) (handwritten document analysis), [deepseek-ocr](https://github.com/HarleyCoops/deepseek-ocr), [olmocr](https://github.com/HarleyCoops/olmocr) (PDF linearization for training data), and a reproduction of [LeCun 1989 handwritten zip-code recognition](https://github.com/HarleyCoops/lecun1989-repro) — the ancestor of all of this.
+### Geospatial, Rust rendering & research infrastructure
 
----
-
-## WorkspaceAlberta Harness — AI for Businesses and Skilled Trades
-
-I design **WorkspaceAlberta Harness**, a custom AI terminal that connects business context with procurement evidence from CanadaBuys and Alberta Purchasing Connection. The aim is practical: help an operator assess an opportunity and produce a useful bid brief, document, or working tool.
-
-My work covers connectors, tool routing, persistent task state, and agent procedures that can be improved through reviewed corrections. It applies the same discipline as the training work: keep the evidence visible, distinguish missing information from a confirmed answer, and measure whether the result helps the person doing the job.
-
----
-
-## Alberta Geospatial & Agent Tooling
-
-| Project | What it shows |
+| Project | What it builds |
 |---|---|
-| [lidar2](https://github.com/HarleyCoops/lidar2) | Map-driven LiDAR visualizer — OpenTopography DEM → multi-layer 3D terrain point clouds (React, Three.js, custom GLSL elevation shaders) |
-| [maplibre-gl-lidar](https://github.com/HarleyCoops/maplibre-gl-lidar) | MapLibre plugin for visualizing LiDAR point clouds |
-| [openArchive](https://github.com/HarleyCoops/openArchive) | Research UX over BC & Alberta archive collections |
-| [AlbertaWorkspaceAgent](https://github.com/HarleyCoops/AlbertaWorkspaceAgent) | Agent-native workspace experiments for Alberta research workflows |
-
----
-
-## Hugging Face Hub
-
-<p>
-  <a href="https://huggingface.co/HarleyCooper"><img alt="Hugging Face profile" src="https://img.shields.io/badge/Hugging%20Face-HarleyCooper-ffcc4d?logo=huggingface&logoColor=111827"></a>
-  <a href="https://huggingface.co/models?author=HarleyCooper"><img alt="Models" src="https://img.shields.io/badge/models-17-16a34a"></a>
-  <a href="https://huggingface.co/datasets?author=HarleyCooper"><img alt="Datasets" src="https://img.shields.io/badge/datasets-7-f59e0b"></a>
-  <a href="https://huggingface.co/spaces?author=HarleyCooper"><img alt="Spaces" src="https://img.shields.io/badge/spaces-8-0ea5e9"></a>
-</p>
-
-| Live demos (Spaces) | Try it |
-|---|---|
-| [Cree1865-Tinker-Inference](https://huggingface.co/spaces/HarleyCooper/Cree1865-Tinker-Inference) | Sample from the Cree1865 training run |
-| [Dakota-.6B](https://huggingface.co/spaces/HarleyCooper/Dakota-.6B) | Dakota grammar RL demo |
-| [AskAboutCIL](https://huggingface.co/spaces/HarleyCooper/AskAboutCIL) | Community-in-the-loop method explainer |
-
-## Weights & Biases
-
-The linked training runs expose reward curves and component metrics. I use these logs to investigate failures and check whether the recorded rewards agree with the verifier.
-
-<p>
-  <a href="https://wandb.ai/christian-cooper-us"><img alt="W&B profile" src="https://img.shields.io/badge/W%26B-christian--cooper--us-FFBE00?logo=weightsandbiases&logoColor=111827"></a>
-  <a href="https://wandb.ai/christian-cooper-us/thinking-machines-qwen3-30b/runs/hda2wqhl"><img alt="Cree1865 run" src="https://img.shields.io/badge/Cree1865%20run-hda2wqhl-111827"></a>
-  <a href="https://wandb.ai/christian-cooper-us/dakota-rl-grammar/runs/7nikv4vp"><img alt="Dakota trainer run" src="https://img.shields.io/badge/Dakota%20trainer-7nikv4vp-111827"></a>
-  <a href="https://wandb.ai/christian-cooper-us/thinking-machines-qwen3-30b/reports/Cree1865-Synthetic-Expansion-V1-Explained-Dashboard--VmlldzoxNzM1MDY2MQ=="><img alt="Explained dashboard" src="https://img.shields.io/badge/W%26B%20report-Cree1865%20explained-7c3aed"></a>
-</p>
+| [`lidar2`](https://github.com/HarleyCoops/lidar2) &amp; [`maplibre-gl-lidar`](https://github.com/HarleyCoops/maplibre-gl-lidar) | OpenTopography DEM → multi-layer 3D terrain point clouds with React, Three.js, MapLibre, and custom GLSL elevation shaders |
+| [`backsearch`](https://github.com/HarleyCoops/backsearch) | Cutoff-safe, point-in-time market and research workbench preventing lookahead leakage |
+| [`openArchive`](https://github.com/HarleyCoops/openArchive) | Research UX over British Columbia &amp; Alberta historical archive collections |
 
 ---
 
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,ts,react,threejs,docker,gcp,git&theme=dark" alt="Python, PyTorch, TypeScript, React, Three.js, Docker, GCP, Git" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,rust,ts,react,threejs,docker,gcp,git&theme=dark" alt="Python, PyTorch, Rust, TypeScript, React, Three.js, Docker, GCP, Git" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/GRPO%20%2F%20RL%20post--training-111827" alt="GRPO and RL post-training" />
-  <img src="https://img.shields.io/badge/Transformers%20%2F%20PEFT%20%2F%20LoRA-ffcc4d?logo=huggingface&logoColor=111827" alt="Transformers, PEFT, LoRA" />
-  <img src="https://img.shields.io/badge/Tinker%20%2F%20Prime%20Intellect-7c3aed" alt="Tinker and Prime Intellect training infra" />
+  <img src="https://img.shields.io/badge/Derivatives%20%26%20Risk-CFA%20%C2%B7%20FRM-0f766e" alt="Derivatives and Risk: CFA, FRM" />
+  <img src="https://img.shields.io/badge/Open%20Post--Training-SFT%20%E2%86%92%20GRPO%20%2F%20RLVR-111827" alt="Open Post-Training: SFT to GRPO and RLVR" />
+  <img src="https://img.shields.io/badge/Tinker%20%C2%B7%20Prime%20verifiers-7c3aed" alt="Thinking Machines Tinker and Prime Intellect verifiers" />
+  <img src="https://img.shields.io/badge/TRL%20%C2%B7%20OpenEnv%20%C2%B7%20vLLM-0b5a6b" alt="TRL, OpenEnv, vLLM" />
+  <img src="https://img.shields.io/badge/Anthropic%20Claude%20SDK%20%C2%B7%20MCP-d97757" alt="Anthropic Claude Agent SDK and MCP" />
+  <img src="https://img.shields.io/badge/Rollout%20Forensics%20%26%20Rubrics-1f2937" alt="Rollout Forensics and Anti-Goodharting Rubrics" />
   <img src="https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?logo=weightsandbiases&logoColor=111827" alt="Weights and Biases" />
   <img src="https://img.shields.io/badge/Manim-0ea5e9" alt="Manim" />
-  <img src="https://img.shields.io/badge/VLM%20extraction%20%2F%20OCR-d97757" alt="VLM extraction and OCR" />
-  <img src="https://img.shields.io/badge/Gradio-f97316" alt="Gradio" />
-  <img src="https://img.shields.io/badge/LangChain%20%2F%20MCP-1f2937" alt="LangChain and MCP" />
-  <img src="https://img.shields.io/badge/Quant%20Finance-0f766e" alt="Quantitative finance" />
 </p>
-
----
-
-## Market Wire
-
-*Live — refreshed every 6 hours by a GitHub Action from CNBC, Reuters, and FT feeds.*
-
-<!-- NEWS:START -->
-| Category | Date | Headline |
-|----------|------|----------|
-| Market | Dec 04, 2026 | [Top Chinese golf courses shut abruptly in 'biggest scale' crackdown](https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html) |
-| Market | Dec 04, 2026 | [Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan](https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html) |
-| Market | Dec 03, 2026 | [Regulator wants to rein in prediction markets' incentive programs, marketing practices](https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html) |
-| Market | Dec 03, 2026 | [Gold jumps almost 3% as bitcoin slides on latest encryption panic](https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html) |
-| Market | Dec 03, 2026 | [Major crypto political donors lend Trump Media $450 million to help repay debt](https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html) |
-| Finance | Dec 04, 2026 | [US economy unexpectedly loses 6,000 jobs in November](https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1) |
-| Finance | Dec 04, 2026 | [The humbling of Jensen Huang](https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1) |
-| Finance | Dec 04, 2026 | [The meaning of Warren Buffett](https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1) |
-| Finance | Dec 04, 2026 | [The incredible inefficiency of global trade](https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1) |
-| Finance | Dec 04, 2026 | [Crypto executives see ‘existential’ risk for bitcoin amid encryption threat](https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1) |
-
-<!-- NEWS:END -->
-
----
-
-## GitHub Analytics
-
-<details open>
-  <summary><strong>Open stats dashboards</strong></summary>
-
-  <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=harleycoops&theme=react&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak stats" />
-  </p>
-
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=harleycoops&show_icons=true&theme=react&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harleycoops&layout=compact&theme=react&hide_border=true&langs_count=8" alt="Top languages" />
-  </p>
-
-  <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harleycoops&theme=github_dark" alt="GitHub profile summary card" />
-  </p>
-
-  <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=harleycoops&theme=react-dark&hide_border=true&area=true" alt="GitHub activity graph" />
-  </p>
-</details>
-
-<details>
-  <summary><strong>Star history — Math-To-Manim</strong></summary>
-  <p align="center">
-    <a href="https://www.star-history.com/?repos=HarleyCoops%2FMath-To-Manim&type=date&legend=top-left">
-      <img src="https://api.star-history.com/chart?repos=HarleyCoops/Math-To-Manim&type=date&legend=top-left" alt="Math-To-Manim star history chart" width="80%" />
-    </a>
-  </p>
-</details>
 
 ---
 
 ## Receipts
 
 <details>
-  <summary>Small artifacts I keep around</summary>
+  <summary>Selected notes &amp; citations</summary>
 
   <p align="center">
-    <img src="./Public/reply.jpg" alt="Karpathy comment screenshot" width="80%" />
+    <img src="./Public/reply.jpg" alt="Andrej Karpathy comment screenshot" width="80%" />
   </p>
 
   <p align="center">
-    <img src="./Public/HubleGoogleScholar.jpg" alt="Google Scholar screenshot" width="80%" />
+    <img src="./Public/HubleGoogleScholar.jpg" alt="Google Scholar citation screenshot" width="80%" />
   </p>
 </details>
 
@@ -383,8 +336,4 @@ The linked training runs expose reward curves and component metrics. I use these
   <a href="https://kaggle.com/christianhcooper">Kaggle</a>
 </p>
 
-<p align="center"><em>Interested in low-resource language modeling, RL environments, or agent harnesses? The repos and run cards above show how I work. Get in touch if you are building in the same direction.</em></p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d97757,50:7f1d1d,100:111827&height=120&section=footer" alt="Footer banner" width="100%" />
-</p>
+<p align="center"><em>Building open post-training recipes, verifiable RL environments, trajectory forensics, or sovereign agentic systems? Every claim above links to public code, checkpoints, rollout traces, or W&amp;B ledgers — reach out if our problems overlap.</em></p>
