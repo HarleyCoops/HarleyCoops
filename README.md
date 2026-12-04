@@ -15,7 +15,7 @@ Derivatives trader & risk practitioner · open post-training & verifiable RL · 
   <img src="https://komarev.com/ghpvc/?username=harleycoops&label=Profile%20views&color=d97757&style=flat" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/HarleyCoops?label=Followers&style=flat&color=111827&logo=github" alt="GitHub followers" />
   <img src="https://img.shields.io/github/stars/HarleyCoops?label=Total%20stars&style=flat&color=111827&logo=github" alt="Total GitHub stars" />
-  <img src="https://img.shields.io/badge/Post--Training%20Brief-Dakota%20%C2%B7%20Cree%20%C2%B7%20RLVR-0b5a6b" alt="Open Post-Training Brief" />
+  <a href="https://github.com/HarleyCoops/Dakota1890/blob/main/docs/TRILLIUM_POST_TRAINING_BRIEF.md"><img src="https://img.shields.io/badge/Post--Training%20Brief-Dakota%20%C2%B7%20Cree%20%C2%B7%20RLVR-0b5a6b" alt="Open Post-Training Brief" /></a>
 </p>
 
 <p align="center">
@@ -70,9 +70,9 @@ A career pricing convexity and auditing risk changes how you read a training run
 
 1. **Cold RL hits an exploration wall and Goodharts partial credit.** Launching GRPO directly from `Qwen3-30B-A3B` on both Dakota (Riggs 1890) and Cree (Watkins 1865, 800 steps / 102.4k rollouts) produced steadily rising scalar reward (`0.11 → 0.32` in Dakota; `0.15 → 0.31` in Cree) while **true `exact_match` stayed at `0.00–0.03`**. Per-channel ledgers exposed why: with near-zero probability mass over valid stems, 95% of rollout groups carried illusory variance driven entirely by `char_dice` bigram overlap (`0.42–0.62`) and format length (`~0.95`).
 2. **Naive single-turn SFT teaches the lexicon (`3% → 53%`) but wipes out tool use (`79% → 3%`).** Three supervised passes over `56,120` single-turn dictionary rows gave `Qwen3.5-4B` and `Qwen3.6-35B` lexical support, but taught the policy to emit immediate `ANSWER:` completions on every prompt — collapsing multi-turn `LOOKUP:` tool invocation.
-3. **Separating what SFT and GRPO own solves both for under $40:**
-   - **Data-side cure — Turn-Split Mixed-Trajectory SFT (`Inkling-2-Small`, $33.70 on Tinker):** Synthesizing `3,000` 1-hop and `2,447` 2-hop `LOOKUP:` episodes directly from the dictionary index (verified to score `1.0`, split into `69,461` per-assistant-turn rows so train and inference prefixes match identically) lifted memory recall from **`3.0%` to `83.5%`**, reached **`81.6%`** on unseen held-out word families, held 1-hop and 2-hop tool lookup at **`100%`**, and compressed median evaluation output **55×** (`730 → 11` tokens).
-   - **RL-side cure — Post-SFT GRPO Recovery & Wave 1 Ablations (`Qwen3.5-4B`, $1.12 RL after $3.61 SFT):** Starting from a word-only SFT checkpoint whose tool lookup had collapsed to `0.00`, **30 steps of GRPO** (`32 × 8` rollouts) recovered 1-hop `LOOKUP:` to **`0.85`** (`100%` target entry visited), 2-hop lookup to **`0.63`**, and nearly doubled held-out POS accuracy (`0.38 → 0.73`). Live Wave 1 GRPO arms (`--rl-arm {baseline, a1, a2, c1}`) test gated rewards (dropping `char_dice` from the gradient), damped advantage scaling (`σ_min = 0.25`), and Stage-1 KL anchoring (`kl_penalty_coef = 0.05`).
+3. **Separating what SFT and GRPO own solves both for under \$40:**
+   - **Data-side cure — Turn-Split Mixed-Trajectory SFT (`Inkling-2-Small`, `$33.70` on Tinker):** Synthesizing `3,000` 1-hop and `2,447` 2-hop `LOOKUP:` episodes directly from the dictionary index (verified to score `1.0`, split into `69,461` per-assistant-turn rows so train and inference prefixes match identically) lifted memory recall from **`3.0%` to `83.5%`**, reached **`81.6%`** on unseen held-out word families, held 1-hop and 2-hop tool lookup at **`100%`**, and compressed median evaluation output **55×** (`730 → 11` tokens).
+   - **RL-side cure — Post-SFT GRPO Recovery & Wave 1 Ablations (`Qwen3.5-4B`, `$1.12` RL after `$3.61` SFT):** Starting from a word-only SFT checkpoint whose tool lookup had collapsed to `0.00`, **30 steps of GRPO** (`32 × 8` rollouts) recovered 1-hop `LOOKUP:` to **`0.85`** (`100%` target entry visited), 2-hop lookup to **`0.63`**, and nearly doubled held-out POS accuracy (`0.38 → 0.73`). Live Wave 1 GRPO arms (`--rl-arm {baseline, a1, a2, c1}`) test gated rewards (dropping `char_dice` from the gradient), damped advantage scaling (`σ_min = 0.25`), and Stage-1 KL anchoring (`kl_penalty_coef = 0.05`).
 
 <table>
   <tr>
