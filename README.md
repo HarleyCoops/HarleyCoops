@@ -34,7 +34,7 @@ A career pricing convexity and auditing risk changes how you read a training run
   <tr>
     <td align="center" width="20%"><strong>3,100+</strong><br/>stars on Math-To-Manim</td>
     <td align="center" width="20%"><strong>39 / 18 / 25</strong><br/>HF models, datasets, Spaces</td>
-    <td align="center" width="20%"><strong>2</strong><br/>Prime <code>verifiers</code> wheels</td>
+    <td align="center" width="20%"><strong>3</strong><br/>Prime <code>verifiers</code> wheels</td>
     <td align="center" width="20%"><strong>490K+</strong><br/>anchored RL &amp; trace rows</td>
     <td align="center" width="20%"><strong>Live in prod</strong><br/>Canadian sovereign Anthropic systems</td>
   </tr>
