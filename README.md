@@ -15,6 +15,7 @@ Derivatives trader & risk practitioner · open post-training & verifiable RL · 
   <img src="https://komarev.com/ghpvc/?username=harleycoops&label=Profile%20views&color=d97757&style=flat" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/HarleyCoops?label=Followers&style=flat&color=111827&logo=github" alt="GitHub followers" />
   <img src="https://img.shields.io/github/stars/HarleyCoops?label=Total%20stars&style=flat&color=111827&logo=github" alt="Total GitHub stars" />
+  <a href="https://viewskill.com/dev/harleycoops?utm_source=badge&utm_medium=readme"><img src="https://viewskill.com/api/badge/harleycoops" alt="ViewSkill GitHub Score" /></a>
   <a href="https://github.com/HarleyCoops/Dakota1890/blob/main/docs/TRILLIUM_POST_TRAINING_BRIEF.md"><img src="https://img.shields.io/badge/Post--Training%20Brief-Dakota%20%C2%B7%20Cree%20%C2%B7%20RLVR-0b5a6b" alt="Open Post-Training Brief" /></a>
 </p>
 
